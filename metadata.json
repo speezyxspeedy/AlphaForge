@@ -1,0 +1,6 @@
+{
+  "name": "AlphaForge",
+  "description": "Institutional quantitative research, backtesting, walk-forward validation, risk analytics, and portfolio intelligence workbench.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
